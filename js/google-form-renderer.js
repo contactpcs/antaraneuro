@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AntaraNeuro CLINICS — Google Form renderer
+   Antara Neuro CLINICS — Google Form renderer
    google-form-renderer.js — Renders a normalized Google Form schema (see
    scripts/lib/google-form-sync.mjs) one section per screen, and submits the
    answers to the Google Form so they land in its linked Sheet.

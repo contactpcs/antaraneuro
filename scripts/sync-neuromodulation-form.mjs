@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Pulls the live "Neuromodulation Interest Form : AntaraNeuro Clinics Pvt Ltd"
+// Pulls the live "Neuromodulation Interest Form : Antara Neuro Clinics Pvt Ltd"
 // Google Form and regenerates everything the form page renders from.
 //
 //   npm run form:sync                    fetch the live form, update forms/ and the page

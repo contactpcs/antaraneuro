@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AntaraNeuro CLINICS — Google Form core
+   Antara Neuro CLINICS — Google Form core
    google-form-core.js — Navigation, validation and submission encoding for a
    normalized Google Form schema (see scripts/lib/google-form-sync.mjs).
 

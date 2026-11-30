@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate the tech-summit QR code (PNG for screens/print, SVG for print vendors).
 
-    python3 scripts/generate-summit-qr.py                  # https://antaraneuroclinics.com/summit
+    python3 scripts/generate-summit-qr.py                  # https://antaraneuro.com/summit
     python3 scripts/generate-summit-qr.py <other-url>
 
 Needs the `qrcode` and `Pillow` packages. Output goes to qr/ (not deployed).
@@ -13,7 +13,7 @@ import qrcode
 import qrcode.image.svg
 from qrcode.constants import ERROR_CORRECT_Q
 
-URL = sys.argv[1] if len(sys.argv) > 1 else "https://antaraneuroclinics.com/summit"
+URL = sys.argv[1] if len(sys.argv) > 1 else "https://antaraneuro.com/summit"
 OUT = Path(__file__).resolve().parent.parent / "qr"
 OUT.mkdir(exist_ok=True)
 

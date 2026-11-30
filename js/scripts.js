@@ -1,5 +1,5 @@
 /**
- * AntaraNeuro CLINICS — scripts.js
+ * Antara Neuro CLINICS — scripts.js
  * Vanilla JS: Navigation, FAQ accordions, Condition cards,
  * Reveal animations, Counter animation, Smooth scroll.
  */

@@ -1,4 +1,4 @@
-/* AntaraNeuro summit page — progressive enhancement only.
+/* Antara Neuro summit page — progressive enhancement only.
    Without JS (or with reduced motion) everything is simply visible. */
 (function () {
   'use strict';
@@ -10,8 +10,8 @@
     share.hidden = false;
     share.addEventListener('click', function () {
       navigator.share({
-        title: 'AntaraNeuro Clinics',
-        text: 'AntaraNeuro Clinics — non-invasive neuromodulation care, built in Pune.',
+        title: 'Antara Neuro Clinics',
+        text: 'Antara Neuro Clinics — non-invasive neuromodulation care.',
         url: location.href.split('#')[0]
       }).catch(function () {});
     });
