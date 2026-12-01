@@ -18,21 +18,6 @@
     ],
     "redirects": [
       {
-        "source": "/neuromodulation-interest-prerna-shah",
-        "destination": "/neuromodulation-interest",
-        "type": 301
-      },
-      {
-        "source": "/neuromodulation-interest-prerna-shah/",
-        "destination": "/neuromodulation-interest",
-        "type": 301
-      },
-      {
-        "source": "/neuromodulation-interest-prerna-shah.html",
-        "destination": "/neuromodulation-interest",
-        "type": 301
-      },
-      {
         "source": "/neuromodulation-interest/",
         "destination": "/neuromodulation-interest",
         "type": 301
